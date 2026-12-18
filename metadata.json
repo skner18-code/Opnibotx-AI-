@@ -1,0 +1,6 @@
+{
+  "name": "SSCANER-INTEL & Skaner Developer API",
+  "description": "Enterprise-grade AI studio and developer API portal for SSCANER-INTEL & Meta Scanerap with multilingual support, live playground, and code generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
